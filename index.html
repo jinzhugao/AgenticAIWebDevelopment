@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agentic AI for Web Development</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-pending">
+  <main>
+    <header class="hero">
+      <h1>Agentic AI for Web Development</h1>
+      <p>This site collects the setup guide, web-development prompt examples, and starter project ideas you can use to build websites and web apps with agentic AI.</p>
+      <div class="button-row">
+        <a class="button primary" href="codex.html">Codex Setup</a>
+        <a class="button" href="#prompts">Website Prompts</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <p class="section-label">Later</p>
+      <h2>How to think about agentic AI for web projects</h2>
+      <p>Do not start with a vague request like “build me a website.” Start with a clear audience, a narrow goal, a required feature set, and a visible deliverable.</p>
+      <div class="terminal-columns">
+        <article class="card">
+          <h3>Design checklist</h3>
+          <ol>
+            <li>Choose a concrete product: landing page, dashboard, booking site, portfolio, or internal tool.</li>
+            <li>Define the audience and the main call to action.</li>
+            <li>Specify the stack, visual direction, data source, and deployment target.</li>
+            <li>Ask for working code, not just mockups.</li>
+            <li>Require responsive layout, real interactions, and basic testing.</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>Failure checklist</h3>
+          <ol>
+            <li>Did the agent produce generic UI instead of a purposeful design?</li>
+            <li>Did it ignore mobile layout?</li>
+            <li>Did it skip real data flow or form behavior?</li>
+            <li>Did it leave the project without instructions or tests?</li>
+            <li>Did it build something visually polished but technically shallow?</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="section-label">Starter Kit</p>
+      <h2>Minimal web development agent prompt</h2>
+      <p>You can start from this template and adapt it to a specific website or app idea.</p>
+      <div class="command-block">
+        <code>You are a coding agent building a production-style web project.
+
+Your job:
+1. Build the requested site or app end-to-end.
+2. Use the files in the current repo.
+3. Make the UI responsive on desktop and mobile.
+4. Add real interactions, not static placeholders.
+5. Explain how to run and test the project.
+6. Avoid generic design choices when a stronger visual direction is possible.
+
+Before finishing:
+- verify the routes or pages
+- check the layout on small screens
+- include sample data or mock content if needed</code>
+      </div>
+    </section>
+
+    <section class="section" id="prompts">
+      <p class="section-label">Prompts</p>
+      <h2>Starter prompts for web programming projects</h2>
+      <p>These prompts are aimed at popular website and web app ideas students can realistically build or extend in a summer web programming course.</p>
+      <div class="prompt-grid">
+        <article class="prompt">
+          <span class="prompt-number">Prompt 1</span>
+          <h3>Personal portfolio website</h3>
+          <div class="prompt-body">Build a polished personal portfolio website for a computer science student. Include a hero section, project gallery, resume download, skills section, and contact form. Make it responsive, visually distinctive, and easy to customize with new projects later.</div>
+        </article>
+
+        <article class="prompt">
+          <span class="prompt-number">Prompt 2</span>
+          <h3>Restaurant website with online ordering</h3>
+          <div class="prompt-body">Create a restaurant website with a homepage, menu page, featured items, hours/location, and a mock online ordering flow. Include a cart UI, item customization, and a mobile-friendly layout.</div>
+        </article>
+
+        <article class="prompt">
+          <span class="prompt-number">Prompt 3</span>
+          <h3>Event or club website</h3>
+          <div class="prompt-body">Build a website for a student club or campus event series. Include an events calendar, officer/team section, join form, announcements area, and photo gallery. Make it easy for organizers to update content.</div>
+        </article>
+
+        <article class="prompt">
+          <span class="prompt-number">Prompt 4</span>
+          <h3>E-commerce storefront</h3>
+          <div class="prompt-body">Build a small e-commerce storefront with product listings, category filters, product detail pages, cart behavior, and a checkout mockup. Include sample product data and basic state management.</div>
+        </article>
+
+        <article class="prompt">
+          <span class="prompt-number">Prompt 5</span>
+          <h3>Task manager or productivity app</h3>
+          <div class="prompt-body">Create a web app for managing tasks with due dates, priorities, status changes, and filtering. Include a dashboard view, forms for adding and editing tasks, and a clean responsive layout.</div>
+        </article>
+
+        <article class="prompt prompt-custom">
+          <span class="prompt-number">Prompt 6</span>
+          <h3>Choose your own website idea</h3>
+          <div class="prompt-body">Pick a website or web app you would actually want in your portfolio.
+
+If you want better results, specify:
+- the audience
+- the pages or routes
+- the visual style
+- the required features
+- the data source or mock data
+- the framework or stack you want to use</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="section-label">Projects</p>
+      <h2>Mini project ideas</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Portfolio builder</h3>
+          <p>Create a multi-page portfolio site with project filters and a contact workflow.</p>
+        </article>
+        <article class="card">
+          <h3>Campus events platform</h3>
+          <p>Build a responsive event site with registration and announcement features.</p>
+        </article>
+        <article class="card">
+          <h3>Small business storefront</h3>
+          <p>Design a product-driven site with shopping flow and branded landing pages.</p>
+        </article>
+        <article class="card">
+          <h3>Productivity dashboard</h3>
+          <p>Build an interactive web app with lists, charts, forms, and persistent mock state.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>Agentic AI for Web Development</footer>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>

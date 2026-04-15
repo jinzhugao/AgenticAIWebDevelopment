@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Codex Setup | Agentic AI for Web Development</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="auth-pending">
+  <main>
+    <a class="button" href="index.html">Back to workshop home</a>
+
+    <section class="section">
+      <p class="section-label">Codex Setup</p>
+      <h1>Set up Codex</h1>
+      <p class="intro">Codex is OpenAI's terminal-based agentic AI tool. Use this path if you have a ChatGPT Plus or OpenAI API subscription. After setup, come back to the web development workshop home page for the website prompts and project ideas.</p>
+    </section>
+
+    <section class="section">
+      <span class="step-badge">Step 1</span>
+      <h2>Install Node.js</h2>
+      <p class="muted">Codex requires Node.js. Go to <strong>nodejs.org</strong> and download the <strong>LTS</strong> version for your operating system. Run the installer and accept all defaults.</p>
+      <p class="muted">To verify it installed, open your terminal and run:</p>
+      <div class="code-block">node --version</div>
+    </section>
+
+    <section class="section">
+      <span class="step-badge">Step 2</span>
+      <h2>Install Codex</h2>
+      <p class="muted">In Terminal, Windows Terminal, or PowerShell, run:</p>
+      <div class="code-block">npm install -g @openai/codex</div>
+    </section>
+
+    <section class="section">
+      <span class="step-badge">Step 3</span>
+      <h2>Get your OpenAI API key and authenticate</h2>
+      <p class="muted">Sign in at <strong>platform.openai.com</strong>, go to <strong>Settings &gt; API Keys</strong>, create a new key, and use it to launch Codex.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Mac</h3>
+          <div class="code-block">export OPENAI_API_KEY=your-key-here
+codex</div>
+        </article>
+        <article class="card">
+          <h3>Windows (PowerShell)</h3>
+          <div class="code-block">$env:OPENAI_API_KEY="your-key-here"
+codex</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <span class="step-badge">Step 4</span>
+      <h2>Navigate to a folder and start working</h2>
+      <p class="muted">Codex works on the files in whichever folder you are in when you launch it.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Mac</h3>
+          <ol>
+            <li>Open Terminal.</li>
+            <li>Go to your project folder:<div class="code-block">cd Desktop</div></li>
+            <li>Launch Codex.</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>Windows</h3>
+          <ol>
+            <li>Open PowerShell or Windows Terminal.</li>
+            <li>Go to your project folder:<div class="code-block">cd Desktop</div></li>
+            <li>Launch Codex.</li>
+          </ol>
+        </article>
+      </div>
+      <div class="note">A simple first test prompt: <em>“List the files in this folder and tell me what kind of website project this could become.”</em></div>
+    </section>
+
+    <section class="section">
+      <span class="step-badge">More Info</span>
+      <h2>Official documentation</h2>
+      <ul>
+        <li class="muted"><a href="https://developers.openai.com/codex/quickstart" target="_blank" rel="noopener">OpenAI Codex Documentation</a></li>
+      </ul>
+    </section>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>
