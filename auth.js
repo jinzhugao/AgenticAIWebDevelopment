@@ -1,5 +1,5 @@
 const AUTH_CONFIG = {
-  passwordHash: "01c7a057a13e4d927d6b8f7a5c4af6af0979e5a6b5a9c94c3291e7f13d8c2fb8",
+  passwordHash: "83c1e821bbf24770d65d4b23218fcb554383724b6309990e80aed2f0a2c75d9a",
   storageKey: "agentic-ai-webdev-authenticated",
   title: "Agentic AI for Web Development",
   message: "Enter the course password to open this workshop site.",

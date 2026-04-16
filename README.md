@@ -24,6 +24,6 @@ http://127.0.0.1:8020
 
 ## Notes
 
-- This site now includes a lightweight browser-side password gate. The current password is `WebDevSummer2026`.
+- This site now includes a lightweight browser-side password gate. The current password is `UOP`.
 - To change the password, replace the SHA-256 hash in `auth.js` with a hash of your new password.
 - Because this is a static site, this is only light access control for students, not strong server-side security.
